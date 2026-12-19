@@ -82,7 +82,7 @@ Danh sách 44 tướng sở hữu tất sát kỹ độc quyền (專屬必殺�
 | 1255 | Phạm Tăng (范增) | Yêu hồn xung tiêu (妖魂沖霄) | Dẫn yêu khí Cửu U xông thẳng lên trời, giết sạch địch binh xung quanh. |
 | 1295 | Trương Lương (張良) | Thánh cực luân (聖極輪) | Hóa kiếm khí thành vòng sáng thất bảo tản ra, kẻ trúng chiêu không chết cũng bị thương. |
 | 1678 | Lã Trĩ (呂雉) | Cực quang liệt diễm (極光烈焰) | Ngưng tụ khí lửa nóng, gây lửa trắng nóng xoáy tốc độ cao, thiêu rụi vô số địch binh. |
-| 1682 | Tiêu Hà (蕭何) | Tử vi quyết (紫微決) | Dẫn sức Tử Vi Thất Tinh tạo đạn sáng thất tập kích quân địch. |
+| 1682 | Tiêu Hà (蕭何) | Tử vi quyết (紫微決) | Dẫn sức Tử Vi Thất Tinh tạo đạn sáng thật tập kích quân địch. |
 | 1683 | Ngu Cơ (虞姬) | Âm hồn phệ cốt (陰魂噬骨) | Gọi yêu khí Cửu U, câu hồn nuốt phách địch xung quanh, khiến chúng không thể siêu sinh. |
 
 ## Kỹ năng kết hợp đặc biệt của các tướng
