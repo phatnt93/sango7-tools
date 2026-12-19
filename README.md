@@ -30,9 +30,21 @@ Gói Việt hóa dịch menu, tên riêng, vật phẩm, kỹ năng, mô tả, h
 
 Công cụ đọc, so sánh, kiểm tra và chỉnh sửa bản lưu `.sav`. Có thể chỉnh tướng, kỹ năng, trang bị, thành trì, quân đoàn và dữ liệu liên quan. Chọn thư mục game hoặc thư mục Save khi mở ứng dụng; kiểm tra danh sách thay đổi trước khi ghi và giữ bản khôi phục được ứng dụng tạo khi sửa.
 
+![Save Editor - Danh sách tướng và lọc nâng cao](screenshots/save-editor-generals.png)
+
+| Chỉnh trang bị & chỉ số | Kỹ năng & đặc tính |
+| --- | --- |
+| ![Save Editor - Thông tin tướng](screenshots/save-editor-inspector.png) | ![Save Editor - Kỹ năng và đặc tính](screenshots/save-editor-skills.png) |
+
 ## Mod Game
 
 Công cụ chỉnh cấu hình game `Setting/*.ini`, tra cứu dữ liệu, vật phẩm, cửa hàng, kỹ năng, công thức rèn, chức quan, binh chủng và kịch bản. Hỗ trợ bản nháp, profile, xem trước, áp dụng và hoàn nguyên. Hãy đóng game khi áp dụng cấu hình.
+
+![Mod Game - Kỹ năng khởi đầu của tướng](screenshots/mod-game-defskill.png)
+
+| Thông số kỹ năng (`BFMagic.ini`) | Tra cứu cửa hàng (`CitySellItem.ini`) |
+| --- | --- |
+| ![Mod Game - Thông số kỹ năng](screenshots/mod-game-skill-params.png) | ![Mod Game - Tra cứu cửa hàng](screenshots/mod-game-market.png) |
 
 ## Tướng có kỹ năng đặc biệt
 
