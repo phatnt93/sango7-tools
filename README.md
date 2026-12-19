@@ -8,7 +8,7 @@ Các bản phát hành dành cho người chơi **Tam Quốc Quần Anh Truyện
 
 | Tệp trong bản phát hành | Công dụng |
 | --- | --- |
-| `Sango7-Viet-Hoa-*.zip` | Bản Việt hóa tiếng Việt không dấu và trình cài/gỡ |
+| `Sango7-Viet-Hoa-*.zip` | Bản Việt hóa tiếng Việt không dấu (thư mục `Setting/` + hướng dẫn) |
 | `Sango7-Save-Editor-Setup-*.exe` | Bộ cài Save Editor |
 | `Sango7-Save-Editor-*-portable.exe` | Save Editor chạy trực tiếp |
 | `Sango7-Mod-Game-Setup-*.exe` | Bộ cài Mod Game |
@@ -20,11 +20,12 @@ Chọn bản Setup hoặc portable cho mỗi công cụ tùy cách sử dụng.
 ## Cài Việt hóa
 
 1. Thoát Sango7 và giải nén gói ZIP.
-2. Chạy `Cai-Viet-Hoa.cmd`, nhập đường dẫn thư mục chứa `Sango7.exe`.
-3. Khi cài thành công, mở lại game. Trình cài tự kiểm tra phiên bản tệp và tạo bản sao khôi phục.
-4. Để gỡ Việt hóa, thoát game, chạy `Go-Viet-Hoa.cmd` rồi chọn lại cùng thư mục game.
+2. Mở thư mục cài game (nơi chứa `Sango7.exe`; với Steam: **Library → Sango7 → Manage → Browse local files**).
+3. Nếu trong thư mục game đã có `Setting\`, nên sao lưu trước 3 file gốc (nếu có): `SystemText.ini`, `TermText.ini`, `GossipText.ini`.
+4. Copy thư mục `Setting` trong gói giải nén dán vào thư mục cài game (hoặc copy 3 file `.ini` bên trong dán vào `<thư mục game>\Setting\`), chọn ghi đè khi được hỏi. **Không cần chạy script và không chỉnh sửa `Sango7.exe`.**
+5. Mở lại game. Để gỡ Việt hóa, thoát game rồi chép lại 3 file gốc đã sao lưu (hoặc chạy **Verify integrity of game files** trên Steam).
 
-Gói Việt hóa dịch menu, tên riêng, vật phẩm, kỹ năng, mô tả, hội thoại và nhiều thông báo trong game. Bản tiếng Việt không dấu phù hợp với font có sẵn. Cần bản game nguyên bản tương thích để áp dụng patch.
+Gói Việt hóa dịch menu, tên riêng, vật phẩm, kỹ năng, mô tả, hội thoại và thông báo trong game (bằng tiếng Việt không dấu phù hợp với font có sẵn). Một số chuỗi cố định nằm trực tiếp trong `Sango7.exe` được giữ nguyên gốc để không động tới tệp thực thi.
 
 ## Save Editor
 
